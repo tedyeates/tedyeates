@@ -1,7 +1,5 @@
-# TED YEATES                    
 *Software Engineer · Security Specialism*     
 Cambridge, UK → 🇹🇭              
-
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ted--yeates-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ted-yeates-11b14814a)
 [![GitHub](https://img.shields.io/badge/GitHub-tedyeates-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tedyeates)
