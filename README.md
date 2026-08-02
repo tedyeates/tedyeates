@@ -1,9 +1,7 @@
-```
-                 TED YEATES                    
-   Software Engineer · Security Specialism     
-             Cambridge, UK → 🇹🇭              
-                                               
-```
+# TED YEATES                    
+*Software Engineer · Security Specialism*     
+Cambridge, UK → 🇹🇭              
+
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ted--yeates-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ted-yeates-11b14814a)
 [![GitHub](https://img.shields.io/badge/GitHub-tedyeates-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tedyeates)
@@ -52,8 +50,6 @@ I specialise in backend architecture (Python/Django, FastAPI), event-driven micr
 ---
 
 ## 📈 GitHub Stats
-
-[![Ted's GitHub stats](https://github-stats-extended.vercel.app/api?username=tedyeates&show_icons=true&theme=dark&hide_border=true)](https://github.com/tedyeates)
 [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=tedyeates&layout=compact&theme=dark&hide_border=true)](https://github.com/tedyeates)
 
 ---
