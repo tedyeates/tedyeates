@@ -53,8 +53,8 @@ I specialise in backend architecture (Python/Django, FastAPI), event-driven micr
 
 ## 📈 GitHub Stats
 
-[![Ted's GitHub stats](https://github-readme-stats.vercel.app/api?username=tedyeates&show_icons=true&theme=dark&hide_border=true)](https://github.com/tedyeates)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tedyeates&layout=compact&theme=dark&hide_border=true)](https://github.com/tedyeates)
+[![Ted's GitHub stats](https://github-stats-extended.vercel.app/api?username=tedyeates&show_icons=true&theme=dark&hide_border=true)](https://github.com/tedyeates)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=tedyeates&layout=compact&theme=dark&hide_border=true)](https://github.com/tedyeates)
 
 ---
 
