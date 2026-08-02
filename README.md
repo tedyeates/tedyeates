@@ -34,7 +34,7 @@ I specialise in backend architecture (Python/Django, FastAPI), event-driven micr
 
 **Architecture & Databases**
 
-[![My Skills](https://skillicons.dev/icons?i=postgres,mongodb,rabbitmq,aws,nginx&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=postgres,mongodb,rabbitmq,aws,supabase,vercel,nginx&theme=dark)](https://skillicons.dev)
 
 **DevOps & Testing**
 
